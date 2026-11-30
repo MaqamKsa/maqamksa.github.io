@@ -550,7 +550,7 @@ $('#sort').addEventListener('change',e=>{st.sort=e.target.value;render()});
 applyLang();
 
 /* ===== Data from Google Sheets (CSV) — empty links = use built-in data ===== */
-const CFG={hotels:'',rooms:'',seasons:''};
+const CFG={hotels:'https://docs.google.com/spreadsheets/d/e/2PACX-1vRfzCtLMVgwu_wspnl7zLrqp4RolE04pnf50uEn2QMLr1CxPc_J0nNQjdo9EWKTpqw4bWY79s4Ck_Rr/pub?single=true&output=csv&gid=0',rooms:'https://docs.google.com/spreadsheets/d/e/2PACX-1vRfzCtLMVgwu_wspnl7zLrqp4RolE04pnf50uEn2QMLr1CxPc_J0nNQjdo9EWKTpqw4bWY79s4Ck_Rr/pub?single=true&output=csv&gid=1408413926',seasons:'https://docs.google.com/spreadsheets/d/e/2PACX-1vRfzCtLMVgwu_wspnl7zLrqp4RolE04pnf50uEn2QMLr1CxPc_J0nNQjdo9EWKTpqw4bWY79s4Ck_Rr/pub?single=true&output=csv&gid=777486260'};
 function parseCSV(s){const rows=[];let row=[],f='',q=false;for(let i=0;i<s.length;i++){const c=s[i];if(q){if(c=='"'){if(s[i+1]=='"'){f+='"';i++}else q=false}else f+=c}else if(c=='"')q=true;else if(c==','){row.push(f);f=''}else if(c=='\n'||c=='\r'){if(c=='\r'&&s[i+1]=='\n')i++;row.push(f);rows.push(row);row=[];f=''}else f+=c}if(f||row.length){row.push(f);rows.push(row)}return rows.filter(r=>r.some(x=>x.trim()))}
 const N=v=>{const x=parseFloat(String(v||'').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[^\d.\-]/g,''));return isFinite(x)?x:0};
 const D=v=>{v=String(v||'').trim().replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d));let m=v.match(/^(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})/);if(m)return `${m[1]}-${m[2].padStart(2,'0')}-${m[3].padStart(2,'0')}`;m=v.match(/^(\d{1,2})[-/.](\d{1,2})[-/.](\d{4})/);if(m)return `${m[3]}-${m[2].padStart(2,'0')}-${m[1].padStart(2,'0')}`;return ''};
