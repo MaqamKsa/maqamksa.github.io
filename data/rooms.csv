@@ -1,0 +1,41 @@
+رمز الفندق,نوع الغرفة,نوع الغرفة بالإنجليزي,عدد الأشخاص,السعر بدون إفطار,السعر مع إفطار (فاضي = لا يوجد)
+anwar,غرفة مزدوجة,Double room,2,780,840
+anwar,غرفة ثلاثية,Triple room,3,1014,1104
+anwar,غرفة رباعية,Quad room,4,1209,1329
+anwar,جناح,Suite,4,1794,1914
+dallah,غرفة مزدوجة,Double room,2,690,750
+dallah,غرفة ثلاثية,Triple room,3,897,987
+dallah,غرفة رباعية,Quad room,4,1070,1190
+dallah,جناح,Suite,4,1587,1707
+ansar,غرفة مزدوجة,Double room,2,520,580
+ansar,غرفة ثلاثية,Triple room,3,676,766
+ansar,غرفة رباعية,Quad room,4,806,926
+ansar,جناح,Suite,4,1196,1316
+grand,غرفة مزدوجة,Double room,2,430,
+grand,غرفة ثلاثية,Triple room,3,559,
+grand,غرفة رباعية,Quad room,4,666,
+grand,جناح,Suite,4,989,
+kayan,غرفة مزدوجة,Double room,2,290,
+kayan,غرفة ثلاثية,Triple room,3,377,
+kayan,غرفة رباعية,Quad room,4,450,
+kayan,جناح,Suite,4,667,
+samsar,غرفة مزدوجة,Double room,2,260,
+samsar,غرفة ثلاثية,Triple room,3,338,
+samsar,غرفة رباعية,Quad room,4,403,
+samsar,جناح,Suite,4,598,
+mov,غرفة مزدوجة,Double room,2,950,1010
+mov,غرفة ثلاثية,Triple room,3,1235,1325
+mov,غرفة رباعية,Quad room,4,1472,1592
+mov,جناح,Suite,4,2185,2305
+fair,غرفة مزدوجة,Double room,2,1150,1210
+fair,غرفة ثلاثية,Triple room,3,1495,1585
+fair,غرفة رباعية,Quad room,4,1782,1902
+fair,جناح,Suite,4,2645,2765
+mer,غرفة مزدوجة,Double room,2,410,470
+mer,غرفة ثلاثية,Triple room,3,533,623
+mer,غرفة رباعية,Quad room,4,636,756
+mer,جناح,Suite,4,943,1063
+andalus,غرفة مزدوجة,Double room,2,350,
+andalus,غرفة ثلاثية,Triple room,3,455,
+andalus,غرفة رباعية,Quad room,4,542,
+andalus,جناح,Suite,4,805,
