@@ -478,6 +478,7 @@ function render(){
   const rows=r.map(h=>({h,c:cheapest(h,a,b)}));
   const pr=x=>x.c?x.c.sum:1e12;
   rows.sort({dist:(x,y)=>num(x.h.dist)-num(y.h.dist),low:(x,y)=>pr(x)-pr(y),high:(x,y)=>(y.c?y.c.sum:0)-(x.c?x.c.sum:0),stars:(x,y)=>num(y.h.s)-num(x.h.s)||num(x.h.dist)-num(y.h.dist)}[st.sort]);
+  if(st.city=='all')rows.sort((x,y)=>(x.h.c=='makkah'?0:1)-(y.h.c=='makkah'?0:1));
   $('#rtitle').textContent=st.city=='all'?t('all'):t('cityT')(cityN(st.city));
   $('#rsub').textContent=t('count')(rows.length,n);
   $('#list').innerHTML=rows.length?rows.map(({h,c})=>`<article class="hotel">
